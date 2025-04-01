@@ -1,9 +1,9 @@
-                               #    Welcome to the WordPress-Installation-Aws wiki!
+                                 Welcome to the WordPress-Installation-Aws wiki
 
-> Installing WordPress on Ubuntu
-> This guide provides a step-by-step process to install WordPress on an Ubuntu server.
+**> Installing WordPress on Ubuntu**
+**> This guide provides a step-by-step process to install WordPress on an Ubuntu server.**
 
-##   Prerequisites
+ ##   Prerequisites
 
 1. Ubuntu Server (20.04 or later recommended)
 
